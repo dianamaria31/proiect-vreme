@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vremea București</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="utils/style.css">
+
+    
+    <style>
+        body {
+            font-family: 'Roboto Condensed', sans-serif;
+        }
+        header {
+            padding: 30px 0;
+        }
+        h1 {
+            color: #000; 
+        }
+        .dropdown-menu button {
+            width: 100%;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="bg-primary text-center text-white">
+        <h1>Vremea București</h1>
+    </header>
+
+    <main>
+        <section class="choose-location py-5">
+            <div class="container text-center">
+                <h2 class="text-primary mb-4">Alege-ți locația</h2>
+                <p>Caută locația care te interesează.</p>
+                <p>Ai ales orașul curent <strong id="current-city"></strong></p>
+
+                
+                <div class="dropdown d-inline-block mt-3">
+                    <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+                        Poți alege un alt oraș
+                    </button>
+                    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                        <li><button class="dropdown-item">București</button></li>
+                        <li><button class="dropdown-item">Pitești</button></li>
+                        <li><button class="dropdown-item">Brașov</button></li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+<section class="py-5 bg-secondary">
+    <div class="container">
+        <h2>Vremea Curenta</h2>
+        <div class="current-weather d-flex flex-wrap justify-content-evenly align-items-center">
+
+
+        </div>
+    </div>
+
+</section>
+
+<section class="py-5">
+    <div class="container">
+        <h2 class="text-primary text-center mb-5">Prognoza pe 5 zile</h2>
+        <div class="weather-forecast"></div>
+
+    </div>
+
+
+</section>
+
+    </main>
+
+    <footer class="text-center py-4 bg-light">
+        <div class="container">
+            <p class="text-dark text-center m-0 py-3">&copy; 2025 Vremea App</p>
+        </div>
+    </footer>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="api/endpoints.js"></script>
+<script src="utils/weather.js"></script>
+<script src="utils/date.js"></script>
+<script src="sections/CurrentWeather.js"></script>
+ <script src="index.js"></script>
+</body>
+</html>
+</body>
+</html>

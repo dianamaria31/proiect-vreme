@@ -1,0 +1,35 @@
+
+
+body {
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex-grow: 1;
+}
+
+
+header {
+    height: 30vh;
+}
+
+
+.btn-secondary, .btn-secondary:hover, .btn-secondary:focus {
+    background-color: #2bb686 !important;
+    border-color: #2bb686 !important;
+}
+
+.text-primary { color: #8a2be2 !important; }
+.text-secondary { color: #ff69b4 !important; }
+.text-light { color: #eaeaea !important; }
+
+
+.bg-primary { background-color: #141e4c !important; }
+.bg-secondary { background-color: #dfedf5 !important; }
+.bg-dark { background-color: #101d42 !important; }
+
+
+h1, h2, h3 { font-weight: bold; }
